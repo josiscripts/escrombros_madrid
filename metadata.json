@@ -1,0 +1,6 @@
+{
+  "name": "El Chatarrero - Retirada de Escombros y Vaciados Madrid",
+  "description": "Servicio profesional de retirada de escombros, vaciados de pisos, mudanzas y recogida de chatarra en Madrid. Atención 24/7 por Ramón y su equipo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

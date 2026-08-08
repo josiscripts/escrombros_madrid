@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: #1E5128;
+    --color-cta: #FF6B00;
+    --color-header-bg: #16C416;
+    --color-bg-light: #F8F9FA;
+    --color-text-dark: #212529;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+  }
+}
+
+/* Custom marquee animation for header subtext ticker */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: inline-block;
+  white-space: nowrap;
+  animation: marquee 22s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Dark mode variables and class overrides */
+.dark {
+  background-color: #121614 !important;
+  color: #E2E8F0 !important;
+}
+
+.dark .bg-card-theme {
+  background-color: #1C2420 !important;
+  border-color: #2D3B33 !important;
+  color: #E2E8F0 !important;
+}
+
+.dark .text-muted-theme {
+  color: #94A3B8 !important;
+}
+
+.dark .bg-section-alt {
+  background-color: #161D1A !important;
+}
